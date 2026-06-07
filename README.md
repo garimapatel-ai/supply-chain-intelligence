@@ -99,6 +99,29 @@ Global supply chains face:
 | **Database** | PostgreSQL, Redis, TimescaleDB |
 | **MLOps** | MLflow, Docker, Kubernetes, GitHub Actions |
 
+## 🖼️ Visualizations
+
+### Demand Forecasting — TFT Ensemble vs Baselines
+> Actual vs predicted demand with 90% confidence intervals and model MAPE comparison
+
+![Demand Forecast](assets/demand_forecast.png)
+
+---
+
+### Supply Chain Risk Dashboard
+> Regional risk scores and 30-day disruption probability forecast across event types
+
+![Risk Dashboard](assets/risk_dashboard.png)
+
+---
+
+### Inventory Optimization & Monte Carlo Simulation
+> (s,Q) inventory policy simulation and 5,000-scenario cost distribution with VaR
+
+![Inventory Optimization](assets/inventory_optimization.png)
+
+---
+
 ## 📊 Results
 
 | Metric | Value |
